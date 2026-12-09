@@ -1,0 +1,7 @@
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\bin\Debug\Uppgift1.exe.config
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\bin\Debug\Uppgift1.exe
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\bin\Debug\Uppgift1.pdb
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\obj\Debug\Uppgift1.csproj.AssemblyReference.cache
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\obj\Debug\Uppgift1.csproj.CoreCompileInputs.cache
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\obj\Debug\Uppgift1.exe
+C:\Users\alce09001\Documents\Programmering\Prog.Random.uppgifter\Uppgift1\Uppgift1\obj\Debug\Uppgift1.pdb
