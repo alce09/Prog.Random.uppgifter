@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alce09001\\Documents\\Programmering\\Prog.Random.uppgifter\\Uppgift2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0470748A-3782-41EF-B344-1C24F6BFD05E}|Uppgift2\\Uppgift2.csproj|c:\\users\\alce09001\\documents\\programmering\\prog.random.uppgifter\\uppgift2\\uppgift2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0470748A-3782-41EF-B344-1C24F6BFD05E}|Uppgift2\\Uppgift2.csproj|solutionrelative:uppgift2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alce09001\\Documents\\Programmering\\Prog.Random.uppgifter\\Uppgift2\\Uppgift2\\Program.cs",
+              "RelativeDocumentMoniker": "Uppgift2\\Program.cs",
+              "ToolTip": "C:\\Users\\alce09001\\Documents\\Programmering\\Prog.Random.uppgifter\\Uppgift2\\Uppgift2\\Program.cs*",
+              "RelativeToolTip": "Uppgift2\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:19:23.749Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
